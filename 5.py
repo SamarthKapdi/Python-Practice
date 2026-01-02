@@ -1,0 +1,5 @@
+name = input('Enter your name: ')
+roll = int(input('Enter your roll number: '))
+marks = float(input('Enter your marks: '))
+arr = eval(input('Enter your list of items: '))
+print(name, roll, marks, arr)
